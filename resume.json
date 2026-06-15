@@ -1,0 +1,79 @@
+{
+  "header": {
+    "fullName": "Yana Bondarenko",
+    "title": "Junior UX/UI Designer",
+    "contacts": {
+      "email": "bonderenkoyana555@gmail.com",
+      "phone": "+380664671522",
+      "location": "Munich, Germany"
+    }
+  },
+  "summary": {
+    "text": "Junior UX/UI Designer and Computer Science Master's student based in Munich, Germany. Passionate about creating intuitive digital experiences through user-centered design, research, wireframing, and prototyping. Currently developing skills in UX design, front-end technologies, and human-computer interaction while working on academic and personal design projects."
+  },
+  "experience": [
+    {
+      "position": "UX/UI Design Student",
+      "company": "Academic Project",
+      "start": "2025-01",
+      "end": "now",
+      "projects": [
+        {
+          "name": "Mobile Banking App Redesign",
+          "description": "Redesigned the user experience of a mobile banking application as part of a UX/UI study project. Created user flows, wireframes, interactive prototypes, and usability improvements focused on simplifying everyday financial tasks.",
+          "isRecent": true
+        }
+      ]
+    },
+    {
+      "position": "UX/UI Design Student",
+      "company": "Academic Project",
+      "start": "2024-09",
+      "end": "2025-01",
+      "projects": [
+        {
+          "name": "Travel Planning Platform",
+          "description": "Designed a concept for a travel planning platform that helps users organize trips, compare destinations, and manage itineraries. Conducted user research, built wireframes in Figma, and developed high-fidelity prototypes.",
+          "isRecent": false
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master's Degree",
+      "field": "Computer Science",
+      "institution": "Neoversity",
+      "graduation": "2027"
+    },
+    {
+      "degree": "Specialist Degree",
+      "field": "Computer Science",
+      "institution": "Odesa National Polytechnic University",
+      "graduation": "2012"
+    }
+  ],
+  "skills": {
+    "core": [
+      "UX/UI Design",
+      "User Research",
+      "Design Systems",
+      "Wireframing & Prototyping",
+      "Interaction Design"
+    ],
+    "tools": [
+      "Figma",
+      "Adobe Creative Suite",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Git"
+    ],
+    "languages": [
+      "Ukrainian (native)",
+      "Russian (native)",
+      "English (B2)",
+      "German (B2)"
+    ]
+  }
+}
